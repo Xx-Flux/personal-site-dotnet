@@ -4,15 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>咕咕嘎嘎</title>
+    <link rel="stylesheet" href="site.css">
 </head>
+
 <body>
-    <h1>额，不知道该写什么</h1>
-    <p>总而言之，咕咕嘎嘎</p>
+    <h1>Man，What can i say......</h1>
+    <div>自己看B站教程给网站绑完域名之后结果第二天进不去了，跳提示告诉我要备案。</div>
+    <br>
+    <div>想搞一张招商的万事达，结果发现附近没招商银行</div>
+    <br>
+    <div>搞了张中国银行的b站联名万事达卡，结果没看寄卡到达的网点，寄到几十公里外的网点去了</div>
+    <br>
+    <div>银行卡终于寄到附近网点了，结果中国银行软件上的网点定位竟然是错的，高德地图上没有这家网点的定位给我乱定位订到另一个网点去，等我终于找到正确的网点时人家下班了</div>
+    <br>
+    <div>终于拿到万事达卡绑定好Google play的支付方式，甚至给自己整了个新加坡的地址和邮编，满怀期待的打开反重力，结果还是登不进去，手机接受不到登录通知</div>
+    <br>
+    <div>终于用安全码登录成功了，满怀期待的打开反重力，原来是账号的所属地区关联没改</div>
+    <br>
+    <div>第二天，改地区的申请，失败了......</div>
+    <br>
+    <div>唉......</div>
 <section>
     <h2>项目</h2>
     <ul id="project-list">
         <li>正在加载中......</li>
     </ul>
+</section>
+
+<section>
+    <h2>留言</h2>
+
+    <form id="message-form">
+    <div class="message-box">
+        <input
+            id="message-title"
+            name="title"
+            placeholder="标题"
+            aria-label="标题"
+            required>
+
+        <textarea
+            id="message-content"
+            name="content"
+            placeholder="内容"
+            aria-label="内容"
+            required></textarea>
+    </div>
+
+    <button type="submit">提交留言</button>
+</form>
+
+    <p id="message-status"></p>
 </section>
 
 <script src="app.js"></script>

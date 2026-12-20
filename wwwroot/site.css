@@ -1,0 +1,41 @@
+.message-box {
+    width: 100%;
+    max-width: 480px;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    border: 1px solid #999;
+    border-radius: 8px;
+}
+
+.message-box input,
+.message-box textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 0;
+    border: 0;
+    font: inherit;
+}
+
+.message-box input {
+    border-bottom: 1px solid #ddd;
+}
+
+.message-box textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.message-box input:focus,
+.message-box textarea:focus {
+    outline: none;
+}
+
+.message-box:focus-within {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+#message-form button {
+    margin-top: 10px;
+}
